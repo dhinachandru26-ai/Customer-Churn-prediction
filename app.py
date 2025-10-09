@@ -13,7 +13,7 @@ import io
 
 app = Flask(__name__)
 model = pickle.load(open('model.pkl', 'rb'))
-survmodel = pickle.load(open('survivemodel.pkl', 'rb'))
+survmodel = pickle.load(open('survivemosdel.pkl', 'rb'))
 
 @app.route('/')
 def home():
